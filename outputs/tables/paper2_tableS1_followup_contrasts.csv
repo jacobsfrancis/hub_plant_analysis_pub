@@ -1,0 +1,4 @@
+Response,Leaf Estimate,Stigma Estimate,Tissue Contrast,Tissue p,Leaf CA2+ Slope,Stigma CA2+ slope,Slope Difference,Slope p
+Area,3.6834,3.8747,-0.1913,< 0.001,-4.00E-04,-0.0092,0.0088,0.019
+Perimeter,2.5937,2.6074,-0.0137,0.029,3.00E-04,-0.0059,0.0062,0.006
+Circularity,0.4188,0.6038,-0.185,< 0.001,-0.0013,0.0026,-0.0039,0.041
